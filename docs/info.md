@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Connect to 3 input dip switch to understand how 2:1 multiplexer works
 
 ## How to test
 
-Explain how to use your project
+Connect output to an LED and control the dip switch. 
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LED light 
